@@ -35,7 +35,7 @@ type IApi interface {
 // @BasePath /api
 func NewApi(infra infrastructure.IInfrastructure, ioc ioc.IIoc) *Api {
 	docs.SwaggerInfo.Title = infra.Config().ProjectName()
-	docs.SwaggerInfo.Host = fmt.Sprint(infra.Config().Host(), ":", infra.Config().Port())
+	docs.SwaggerInfo.Host = fmt.Sprint(infra.Config().URL())
 
 	return &Api{
 		echo.New(),

@@ -6,6 +6,7 @@ type IConfig interface {
 	EnvName() string
 	Host() string
 	Port() string
+	URL() string
 
 	ReqHeaderApiKey() string
 	ReqHeaderRequestID() string
