@@ -31,6 +31,10 @@ func (c TConfig) Port() string {
 	return get("ALCHEMYPDF_API_PORT")
 }
 
+func (c TConfig) URL() string {
+	return get("ALCHEMYPDF_API_URL")
+}
+
 func (c TConfig) APIKeys() []string {
 	return strings.Split(get("ALCHEMYPDF_API_KEYS"), ",")
 }

@@ -32,6 +32,10 @@ func (c MockConfig) Port() string {
 	return "API_PORT"
 }
 
+func (c MockConfig) URL() string {
+	return "API_URL"
+}
+
 func (c MockConfig) ReqHeaderApiKey() string {
 	return "x-api-key"
 }
